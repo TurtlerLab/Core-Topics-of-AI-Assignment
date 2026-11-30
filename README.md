@@ -16,6 +16,6 @@ In this repository, the whole step-by-step plan is depicted of the experiment co
 1. Goal definition.
 2. Prompt Engineering.
 3. Setting up agents:
-   A) Provision of extensive prompt instructions for Deepseek V4.1 Flash via OpenCode CLI.
-   B) Provision of a simple prompt for Gemini 3.8 Flash via Antigravity CLI.
+A) Provision of extensive prompt instructions for Deepseek V4.1 Flash via OpenCode CLI.
+B) Provision of a simple prompt for Gemini 3.8 Flash via Antigravity CLI.
 4. End-to-end task completion.
