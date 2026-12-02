@@ -1,6 +1,6 @@
 # Multi-Agent Orchestration
 - This repository documents the complete, step-by-step experimental workflow and pipeline conducted for the assignment with the addition of all the files generated in the process.
-- The goal of this experimental workflow was to generate results that are directly comparable to group members, who utilized the same dataset, with the addition of showing what state-of-the-art agentic work is, what it can do, and what considerations from a technical and ethical perspective can be derived from it.
+- The goal of this experimental workflow was to generate results that are directly comparable to group members, who utilized the same dataset, with the addition of showing what small-scale state-of-the-art agentic work is, what it can do, and what considerations from a technical and ethical perspective can be derived from it.
 
 
 # Setup
