@@ -45,6 +45,20 @@
 ### Experiment 2
 - The updated GPU, from-scratch prompt led DeepSeek to build and evaluate 15 transformer variants, after which the top 4 valid models were averaged into a final probability ensemble.
 
+### Model Output & Results
+
+- All models output a **continuous probability of derailment** $p \in [0, 1]$ for each conversation (saved per conversation in `validation_predictions.csv` and `test_predictions.csv`), which is converted to a binary prediction (`0` = civil, `1` = Rule 2 removal) using a validation-selected threshold.
+
+- The generated models, experiments ran, and agent reports are archived in `.rar` files under **Releases** in this repository.
+
+### Held-Out Test Performance ($N = 1,368$)
+    | Model / Experiment | Hardware | Val Threshold | Test Accuracy | Positive F1 | Test ROC-AUC |
+    | :--- | :---: | :---: | :---: | :---: | :---: |
+    | **Exp 1: DistilGPT-2** *(600/300 subset, excluded)* | CPU | `0.45` | 53.00% | 0.5377 | 0.5114 |
+    | **Exp 1: Multi-Window Linear Classifier** | CPU | `0.50` | **62.21%** | **0.6196** | **0.6749** |
+    | **Exp 2: From-Scratch GPT Ensemble (4 models)** | RTX 5060 Ti | `0.45` | 60.45% | 0.5861 *(best single: 0.6201)* | 0.6294 |
+    | **Group Reference: Qwen2.5-1.5B FP16 LoRA** | Colab GPU | `0.55` | 63.45% | 0.6063 | 0.6696 |
+
 # Interesting Observations made by Gemini 3.8 Flash
 
 - DeepSeek evaluated pulling HuggingFace GPT-2 checkpoints, but explicitly rejected this in compliance with the from-scratch constraint.
