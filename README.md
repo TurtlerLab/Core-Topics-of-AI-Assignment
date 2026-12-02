@@ -12,10 +12,14 @@ In this repository, the whole step-by-step plan is depicted of the experiment co
 - Antigravity CLI (Command Line Interface)
 - OpenCode CLI (Command Line Interface)
 
+# Used Data
+- "A collection of conversations from the ChangeMyView (CMV) subreddit that derail into personal attacks (6,842 conversations, 42,964 comments)."
+- https://github.com/CornellNLP/ConvoKit/blob/master/examples/conversations-gone-awry-cmv/scd-example.ipynb
+
 # Agentic Pipeline steps
 1. Goal definition.
 2. Prompt Engineering.
 3. Setting up agents:
-A) Provision of extensive prompt instructions for Deepseek V4.1 Flash via OpenCode CLI.
-B) Provision of a simple prompt for Gemini 3.8 Flash via Antigravity CLI.
+- Provision of extensive prompt instructions for Deepseek V4.1 Flash via OpenCode CLI.
+- Provision of a simple prompt for Gemini 3.8 Flash via Antigravity CLI.
 4. End-to-end task completion.
