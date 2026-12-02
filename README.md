@@ -9,8 +9,8 @@ In this repository, the whole step-by-step plan is depicted of the experiment co
 - GPU: Nvidia RTX 5060 Ti 16Gb
 
 # Software requirements
-- Antigravity CLI (Command Line Interface)
-- OpenCode CLI (Command Line Interface)
+- Antigravity CLI (https://antigravity.google/product/antigravity-cli/)
+- OpenCode CLI (https://opencode.ai/product)
 
 # Used Data
 - "A collection of conversations from the ChangeMyView (CMV) subreddit that derail into personal attacks (6,842 conversations, 42,964 comments)."
