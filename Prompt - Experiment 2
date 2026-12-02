@@ -1,7 +1,5 @@
 The same prompt depicted in "Prompt - Experiment 1.md"
-
 +
-
 Update:
 - Utilize GPU via the installation of CUDA-enabled Pytorch build.
 - Rely only on transformer-based models (Karpathy's GPU from Scratch).
