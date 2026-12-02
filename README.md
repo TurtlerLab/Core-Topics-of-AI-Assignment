@@ -1,8 +1,7 @@
 # Core-Topics-of-AI-Assignment
-In this repository, the whole step-by-step plan is depicted of the experiment conducted for the assignment.
+This repository documents the complete, step-by-step experimental workflow and pipeline conducted for the assignment with the addition of all the files generated in the process.
 
 # Setup
-
 - Windows 11 machine.
 - CPU: Ryzen 5 5600
 - RAM: 32Gb @ 4000Mhz
