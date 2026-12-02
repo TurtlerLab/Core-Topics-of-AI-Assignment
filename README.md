@@ -1,4 +1,4 @@
-# Core-Topics-of-AI-Assignment
+# Multi-Agent Orchestration
 This repository documents the complete, step-by-step experimental workflow and pipeline conducted for the assignment with the addition of all the files generated in the process.
 
 # Setup
@@ -8,10 +8,12 @@ This repository documents the complete, step-by-step experimental workflow and p
 - GPU: Nvidia RTX 5060 Ti 16Gb
 
 # Software requirements
+
+### Agent Orchestration
 - Antigravity CLI (https://antigravity.google/product/antigravity-cli/) (Gemini 3.8 Flash delegated as a live monitor agent).
 - OpenCode CLI (https://opencode.ai/product) (DeepSeek V4.1 Flash Free delegated as an autonomous ML engineering agent).
 
-# Python & Runtime Environment
+### Python & Runtime Environment
 - Python: 3.11
 - Core Packages: `torch` (`2.14.1+cu130` for RTX 5060 Ti Blackwell GPU in Experiment 2; `2.15.0` CPU in Experiment 1), `transformers`,
     `tokenizers`, `scikit-learn`, `pandas`, `numpy`, `scipy`, `joblib`, `nltk`
