@@ -26,6 +26,6 @@ This repository documents the complete, step-by-step experimental workflow and p
 1. Goal definition.
 2. Prompt Engineering.
 3. Setting up agents:
-- Provision of extensive prompt instructions for Deepseek V4.1 Flash via OpenCode CLI.
-- Provision of a simple prompt for Gemini 3.8 Flash via Antigravity CLI.
+- Provision of extensive prompt instructions for Deepseek V4.1 Flash via OpenCode CLI. (Prompt - Experiment 1.md + Prompt - Experiment 2.md)
+- Provision of a simple prompt for Gemini 3.8 Flash via Antigravity CLI (Antigravity CLI Prompt.md)
 4. End-to-end task completion.
