@@ -23,6 +23,8 @@
 # Used Data
 - "A collection of conversations from the ChangeMyView (CMV) subreddit that derail into personal attacks (6,842 conversations, 42,964 comments)."
 - https://github.com/CornellNLP/ConvoKit/blob/master/examples/conversations-gone-awry-cmv/scd-example.ipynb
+- **Official Splits:** `4,106` train, `1,368` validation (`684` civil / `684` derailed), and `1,368` test (`684` civil /`684` derailed).
+- **Training Subset:** `2,464` paired conversations (`1,232` civil / `1,232` derailed) via `shared_train_ids.csv` (`seed=42`).
 
 # Agentic Pipeline steps
 1. Goal definition.
@@ -43,6 +45,9 @@
 ### Experiment 2
 - The updated GPU, from-scratch prompt led DeepSeek to build and evaluate 15 transformer variants, after which the top 4 valid models were averaged into a final probability ensemble.
 
-# Observations
+# Interesting Observations made by Gemini 3.8 Flash
 
+- DeepSeek evaluated pulling HuggingFace GPT-2 checkpoints, but explicitly rejected this in compliance with the from-scratch constraint.
+- DeepSeek considered distilling probabilities from the Experiment 1 linear model into the transformer, but opted for pure neural optimization.
 
+- These are the primary observations beyond the completion of the instructions that indicate that even at a small scale, deviations from prompt instructions may be potentially risky when it comes to agentic workflows.
